@@ -52,6 +52,14 @@ details{margin-top:22px;font-size:16px}summary{cursor:pointer;font-weight:600;co
 footer{background:var(--sky);color:#fff;padding-block:36px;line-height:1.55}footer a{color:#fff}
 @media(min-width:760px){.two{grid-template-columns:1fr 1fr}.ph{grid-template-columns:2fr 3fr}.ph img{height:400px}}
 @media(max-width:520px){.row{grid-template-columns:1fr}.rb i{width:calc((100% - 9.8em)*var(--v))}}
+
+.w{max-width:720px}h1{max-width:none;font-size:clamp(32px,5vw,50px);line-height:1.08}.lead{max-width:none}
+.hero{max-width:720px;margin:0 auto;padding:28px clamp(16px,4vw,40px) 0}.hero .w{padding:0}
+main>*,main>.wide{max-width:none}
+.hero img,.one img,figure.f>img{display:block;width:100%!important;max-width:none!important;height:auto!important;aspect-ratio:2/1;object-fit:cover}
+.three{gap:10px}.three img{height:auto!important;aspect-ratio:4/5}.two{gap:12px}.two img{height:auto}
+figcaption{max-width:none;text-align:center;text-wrap:balance}figure.f{margin-top:26px}main figure+p{margin-top:26px}
+main>p:not(.next):not(.src){text-align:justify;hyphens:auto}
 </style>
 </head>
 <body>
